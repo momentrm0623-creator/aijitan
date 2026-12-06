@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ゆるっとAI時短｜AI活用の個別相談（初回無料）</title>
+<meta name="description" content="AIを仕事で使えるようになりたい人のための、個別相談と伴走。初回の相談は0円です。">
+<link rel="icon" href="images/icon.png">
+<style>
+:root{--ink:#14192d;--sub:#586079;--line:#e1e6f2;--blue:#2457e6;--navy:#0f1b45;--bg:#f3f6fc;--card:#fff;--org:#ff7a1a;--org2:#ffa22e;--yel:#ffd23f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;color:var(--ink);background:#fff;line-height:1.85;-webkit-text-size-adjust:100%;padding-bottom:84px;word-break:auto-phrase;line-break:strict}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+section{padding:84px 0}
+.gray{background:var(--bg)}
+h2{font-size:clamp(26px,4.4vw,38px);font-weight:800;line-height:1.5;text-align:center;letter-spacing:.02em}
+h2 em{font-style:normal;color:var(--blue)}
+h2 .o{color:var(--org)}
+.sub{text-align:center;color:var(--sub);margin:14px auto 0;max-width:640px}
+.kicker{display:block;text-align:center;font-size:12.5px;font-weight:700;letter-spacing:.24em;color:var(--blue);margin-bottom:10px}
+
+/* ボタン */
+.btn{position:relative;display:inline-block;overflow:hidden;background:linear-gradient(180deg,var(--org2),var(--org));color:#fff;text-decoration:none;font-weight:800;font-size:19px;padding:20px 46px;border-radius:999px;letter-spacing:.06em;box-shadow:0 6px 0 #d9590a,0 14px 24px rgba(255,122,26,.35);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(2px);box-shadow:0 4px 0 #d9590a,0 10px 18px rgba(255,122,26,.3)}
+.btn:after{content:"";position:absolute;top:0;left:-70%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 3.6s 1.6s infinite}
+@keyframes shine{0%{left:-70%}30%,100%{left:130%}}
+.btn.sm{font-size:14px;padding:11px 22px;box-shadow:0 3px 0 #d9590a}
+.btn.sm:after{display:none}
+.slash{display:block;font-weight:800;color:var(--org);font-size:17px;letter-spacing:.1em;margin-bottom:12px}
+
+/* 上の帯・ヘッダー */
+.strip{background:var(--blue);color:#fff;text-align:center;font-size:13.5px;font-weight:600;letter-spacing:.06em;padding:9px 16px}
+.strip b{color:var(--yel)}
+header.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;letter-spacing:.04em}
+.logo img{width:36px;height:36px;border-radius:50%}
+
+/* ヒーロー */
+.hero{position:relative;padding:62px 0 70px;overflow:hidden;isolation:isolate;text-align:center;
+ background:radial-gradient(60% 55% at 85% 0%,#dbe6ff 0%,transparent 70%),radial-gradient(50% 50% at 5% 35%,#e9e2ff 0%,transparent 70%),linear-gradient(180deg,#f3f7ff,#fff)}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(36,87,230,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(36,87,230,.06) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(70% 70% at 50% 25%,#000,transparent 80%);mask-image:radial-gradient(70% 70% at 50% 25%,#000,transparent 80%)}
+.pill{display:inline-block;background:#fff;border:1.5px solid var(--blue);color:var(--blue);font-weight:700;font-size:14px;padding:5px 18px;border-radius:999px;letter-spacing:.08em}
+h1{font-size:clamp(34px,6.6vw,62px);font-weight:900;line-height:1.35;letter-spacing:.02em;margin:20px 0 18px}
+h1 em{font-style:normal;color:var(--blue);position:relative;white-space:nowrap}
+h1 em:after{content:"";position:absolute;left:0;right:0;bottom:2px;height:.22em;background:var(--yel);z-index:-1;border-radius:3px}
+.hero .lead{color:var(--sub);max-width:600px;margin:0 auto 34px;font-size:16.5px}
+.zero{position:relative;margin:54px auto 0;max-width:820px;border-radius:24px;overflow:hidden;color:#fff;text-align:left;padding:34px 40px;min-height:230px;display:grid;grid-template-columns:1.3fr 1fr;align-items:center;
+ background:radial-gradient(60% 100% at 100% 0%,rgba(255,236,160,.8),transparent 65%),linear-gradient(120deg,#ff6d12 0%,#ff8f1f 55%,#ffb53a 100%);box-shadow:0 20px 44px rgba(255,122,26,.35)}
+.zero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.08) 0 18px,transparent 18px 36px)}
+.zero>*{position:relative}
+.zero small{display:block;font-size:17px;font-weight:700;letter-spacing:.12em}
+.zero .big{display:flex;align-items:baseline;gap:6px;font-weight:900;line-height:1;margin:2px 0 8px}
+.zero .big b{font-size:clamp(84px,15vw,128px);letter-spacing:-.02em;text-shadow:0 5px 0 rgba(160,60,0,.35);color:#fff}
+.zero .big span{font-size:34px;color:var(--yel);text-shadow:0 3px 0 rgba(160,60,0,.35)}
+.zero p{font-size:15px;font-weight:600;opacity:.97}
+.zero .pic{position:relative;height:220px}
+.zero .pic img{position:absolute;bottom:-40px;filter:drop-shadow(0 8px 12px rgba(120,40,0,.35))}
+.zero .pic .g{height:260px;right:76px}.zero .pic .c2{height:134px;right:0}
+.chips{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.chips span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 18px;font-size:14px;font-weight:700;box-shadow:0 4px 12px rgba(20,35,90,.06)}
+.chips span:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--blue);margin-right:8px}
+
+/* お悩み */
+.worry{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.card{background:var(--card);border-radius:18px;padding:26px 24px 28px;box-shadow:0 8px 24px rgba(20,35,90,.07)}
+.tagp{display:inline-block;background:#e6edff;color:var(--blue);font-weight:800;font-size:13.5px;padding:3px 14px;border-radius:6px;margin-bottom:14px}
+.card ul{list-style:none}
+.card li{position:relative;padding-left:20px;margin-top:10px;font-weight:600;line-height:1.7}
+.card li:before{content:"";position:absolute;left:0;top:.7em;width:9px;height:9px;border-radius:50%;background:var(--blue)}
+.arrow{display:block;width:0;height:0;margin:34px auto 0;border-left:34px solid transparent;border-right:34px solid transparent;border-top:28px solid var(--blue)}
+
+/* 強み */
+.points{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:54px}
+.pt{background:#fff;border-radius:18px;padding:36px 24px 28px;text-align:center;box-shadow:0 8px 24px rgba(20,35,90,.07);position:relative;border-top:5px solid var(--blue)}
+.pt .n{position:absolute;left:50%;top:-26px;margin-left:-28px;width:56px;height:56px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;font-size:10.5px;letter-spacing:.06em;display:grid;place-items:center;line-height:1.1;box-shadow:0 6px 14px rgba(36,87,230,.4)}
+.pt .n b{display:block;font-size:21px;letter-spacing:0;text-align:center}
+.pt h3{font-size:19px;font-weight:800;margin:6px 0 8px;line-height:1.5}
+.pt p{font-size:14.5px;color:var(--sub);text-align:left}
+
+/* 実績 */
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.work{background:var(--card);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(20,35,90,.08)}
+.work .vis{height:220px;background:#0b1224;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.work .vis img{height:100%;width:auto;display:block}
+.work .vis.light{background:#eef2ff}
+.work .body{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.work .no{font-size:12px;letter-spacing:.2em;color:var(--blue);font-weight:800}
+.work h3{font-size:18.5px;line-height:1.55;font-weight:800}
+.work p{font-size:14.5px;color:var(--sub);line-height:1.8}
+.ask{font-size:13.5px;background:#f3f6fc;border-radius:8px;padding:10px 14px;line-height:1.7}
+.ask i{display:block;font-style:normal;font-size:11.5px;letter-spacing:.14em;color:var(--blue);font-weight:700;margin-bottom:2px}
+.fold{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:6px;width:86%}
+.fold .b{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 6px;text-align:center;font-size:12px;color:var(--sub);line-height:1.5}
+.fold .b strong{display:block;font-size:32px;color:var(--ink);line-height:1.2;font-weight:800}
+.fold .ar{color:var(--org);font-size:24px;font-weight:800}
+.fold .chp{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;grid-column:1/-1;margin-top:8px}
+.fold .chp span{font-size:11.5px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--sub)}
+.note-s{font-size:12.5px;color:var(--sub);margin-top:22px;text-align:center}
+
+/* 相談のイメージ（チャット） */
+.talk{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;margin-top:44px}
+.talk .txt h3{font-size:24px;font-weight:800;line-height:1.55;margin-bottom:12px}
+.talk .txt p{color:var(--sub)}
+.chat{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 18px 22px;box-shadow:0 30px 60px rgba(20,35,90,.14);min-height:390px;max-width:420px;width:100%;justify-self:center}
+.chat-h{display:flex;align-items:center;gap:10px;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:16px}
+.chat-h img{width:38px;height:38px;border-radius:50%}
+.chat-h b{display:block;font-size:14px;line-height:1.3}.chat-h small{color:var(--sub);font-size:11.5px}
+.msg{max-width:88%;font-size:13.5px;line-height:1.75;padding:11px 15px;border-radius:16px;margin-bottom:10px;opacity:0;transform:translateY(10px) scale(.98)}
+.msg.you{margin-left:auto;background:var(--blue);color:#fff;border-bottom-right-radius:4px}
+.msg.me{background:#eef1fa;border-bottom-left-radius:4px}
+.dots{display:inline-flex;gap:4px;padding:12px 15px;background:#eef1fa;border-radius:16px;border-bottom-left-radius:4px;opacity:0;margin-bottom:10px}
+.dots i{width:6px;height:6px;border-radius:50%;background:#9aa6c8;animation:blink 1.2s infinite}
+.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
+@keyframes blink{0%,60%,100%{opacity:.3}30%{opacity:1}}
+.vcap{margin-top:12px;font-size:12px;color:var(--sub);text-align:center;letter-spacing:.08em}
+.chat.play .msg.m1{animation:msgin .6s .3s forwards}.chat.play .msg.m2{animation:msgin .6s 1.8s forwards}.chat.play .msg.m3{animation:msgin .6s 3.3s forwards}.chat.play .msg.m4{animation:msgin .6s 4.6s forwards}
+.chat.play .dots.d1{animation:msgin .3s 1.1s forwards,gone .2s 1.75s forwards}.chat.play .dots.d2{animation:msgin .3s 2.6s forwards,gone .2s 3.25s forwards}
+@keyframes msgin{to{opacity:1;transform:none}}
+@keyframes gone{to{opacity:0;position:absolute;visibility:hidden}}
+
+/* 安心 */
+.safe{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.safe .card{border-left:5px solid var(--blue);border-radius:12px;padding:22px 22px}
+.safe b{display:block;color:var(--blue);font-size:12.5px;letter-spacing:.18em;margin-bottom:4px}
+
+/* ステップ */
+.steps{max-width:700px;margin:44px auto 0}
+.step{background:#fff;border-radius:18px;padding:22px 26px;display:grid;grid-template-columns:78px 1fr;gap:18px;align-items:center;box-shadow:0 8px 24px rgba(20,35,90,.07)}
+.step .no{background:var(--blue);color:#fff;border-radius:12px;text-align:center;padding:8px 0;font-size:12px;font-weight:800;letter-spacing:.14em;line-height:1.2}
+.step .no b{display:block;font-size:30px;letter-spacing:0}
+.step h3{font-size:19px;font-weight:800}
+.step p{font-size:14.5px;color:var(--sub);margin-top:2px}
+.step+.step{margin-top:44px;position:relative}
+.step+.step:before{content:"";position:absolute;left:50%;top:-34px;margin-left:-16px;border-left:16px solid transparent;border-right:16px solid transparent;border-top:20px solid var(--blue)}
+
+/* FAQ */
+.faq{max-width:760px;margin:44px auto 0}
+details{background:#fff;border-radius:14px;margin-bottom:12px;box-shadow:0 6px 18px rgba(20,35,90,.06);overflow:hidden}
+summary{cursor:pointer;list-style:none;padding:20px 54px 20px 64px;font-weight:800;position:relative;line-height:1.6}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"Q";position:absolute;left:20px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;display:grid;place-items:center;font-size:15px}
+summary:after{content:"＋";position:absolute;right:22px;top:18px;color:var(--blue);font-size:20px;font-weight:700}
+details[open] summary:after{content:"－"}
+details .a{padding:0 24px 22px 64px;color:var(--sub);font-size:15px;position:relative}
+details .a:before{content:"A";position:absolute;left:20px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--org);color:#fff;font-weight:800;display:grid;place-items:center;font-size:15px}
+
+/* 最後のCTA */
+.final{background:linear-gradient(135deg,#0f1b45 0%,#1b3180 60%,#2b52c9 100%);color:#fff;text-align:center;position:relative;overflow:hidden;padding-bottom:0}
+.final:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:50px 50px;-webkit-mask-image:radial-gradient(60% 80% at 50% 40%,#000,transparent 80%);mask-image:radial-gradient(60% 80% at 50% 40%,#000,transparent 80%)}
+.final .wrap{position:relative}
+.final h2{color:#fff}.final h2 .o{color:var(--yel)}
+.final p{opacity:.9;margin:14px 0 30px}
+.final .pic{height:150px;position:relative;margin-top:30px}
+.final .pic img{position:absolute;bottom:-4px;filter:drop-shadow(0 8px 12px rgba(0,0,0,.4))}
+.final .pic .g{height:170px;left:50%;margin-left:-150px}.final .pic .c2{height:96px;left:50%;margin-left:30px}
+
+/* 運営者 */
+.about dl{display:grid;grid-template-columns:150px 1fr;max-width:760px;margin:36px auto 0;background:#fff;border-radius:16px;box-shadow:0 8px 24px rgba(20,35,90,.07);overflow:hidden}
+.about dt,.about dd{padding:18px 22px;border-bottom:1px solid var(--line)}
+.about dt{font-weight:800;color:var(--blue);font-size:14px;background:#f7f9ff}
+.about dt:nth-last-of-type(1),.about dd:last-of-type{border-bottom:0}
+footer{padding:30px 0 40px;text-align:center;font-size:12.5px;color:var(--sub);border-top:1px solid var(--line)}
+
+/* 画面の下に付いてくるバナー */
+.fixed{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+.fixed a{display:flex;align-items:center;justify-content:center;gap:14px;max-width:760px;margin:0 auto;border-radius:12px;padding:12px 18px;text-decoration:none;color:#fff;font-weight:800;background:linear-gradient(100deg,var(--org),var(--org2));box-shadow:0 4px 0 #d9590a;position:relative;overflow:hidden}
+.fixed a:after{content:"";position:absolute;top:0;left:-70%;width:30%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);animation:shine 3.6s 2.4s infinite}
+.fixed .z{font-size:13px;letter-spacing:.08em}
+.fixed .z b{font-size:26px;color:var(--yel);margin:0 2px;text-shadow:0 2px 0 rgba(160,60,0,.4)}
+.fixed .t{font-size:16px;letter-spacing:.04em}
+
+/* 出てくるアニメーション */
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(40px,30px) scale(1.15)}}
+.hero .in1>*{opacity:0;animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+.hero .in1>*:nth-child(1){animation-delay:.05s}.hero .in1>*:nth-child(2){animation-delay:.2s}.hero .in1>*:nth-child(3){animation-delay:.35s}.hero .in1>*:nth-child(4){animation-delay:.5s}
+.hero .zero{opacity:0;animation:up 1s .75s cubic-bezier(.2,.7,.2,1) forwards}
+.hero .chips{opacity:0;animation:up .9s 1.05s cubic-bezier(.2,.7,.2,1) forwards}
+.blob{position:absolute;z-index:-1;border-radius:50%;filter:blur(70px);opacity:.5;animation:drift 18s ease-in-out infinite alternate}
+.bl1{width:420px;height:420px;background:#c9d8ff;right:4%;top:2%}.bl2{width:340px;height:340px;background:#e0d6ff;left:-6%;bottom:-8%;animation-delay:-7s}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.zero .pic img{transform:translateY(70px);opacity:0;animation:picin .9s 1.2s cubic-bezier(.2,.8,.2,1) forwards}
+.zero .pic .c2{animation-delay:1.4s}
+@keyframes picin{to{transform:none;opacity:1}}
+.final .pic img{transform:translateY(70px);opacity:0;transition:transform .9s cubic-bezier(.2,.8,.2,1),opacity .9s}
+.final.in .pic img{transform:none;opacity:1;transition-delay:.3s}.final.in .pic .c2{transition-delay:.5s}
+.pt.in .n{animation:pop .6s .3s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+.zero .big b{display:inline-block;animation:zpop .8s 1.0s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes zpop{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}
+
+@media(max-width:820px){
+ section{padding:62px 0}
+ .wrap{padding:0 20px}
+ .hero{padding:44px 0 56px}
+ .zero{grid-template-columns:1fr;padding:28px 24px 0;text-align:center}
+ .zero .big{justify-content:center}
+ .zero .pic{height:190px;margin-top:6px}.zero .pic .g{left:50%;right:auto;margin-left:-130px;height:230px;bottom:-34px}.zero .pic .c2{left:50%;right:auto;margin-left:20px;height:120px;bottom:-34px}
+ .worry,.points,.works,.safe{grid-template-columns:1fr}
+ .points{gap:40px}
+ .talk{grid-template-columns:1fr;gap:30px}
+ .step{grid-template-columns:64px 1fr;padding:18px}
+ .about dl{grid-template-columns:1fr}.about dt{border-bottom:0;padding-bottom:6px}.about dd{padding-top:0}
+ .strip .pc{display:none}
+ .btn{font-size:17px;padding:18px 28px}
+ .final .pic .g{margin-left:-130px;height:150px}.final .pic .c2{margin-left:20px;height:84px}
+ summary{padding:18px 46px 18px 58px;font-size:15px}details .a{padding:0 18px 20px 58px;font-size:14.5px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{animation:none!important;transition:none!important}
+ .rv,.hero .in1>*,.hero .zero,.hero .chips,.msg,.zero .pic img,.final .pic img,.zero .big b{opacity:1!important;transform:none!important}
+ .dots{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="strip">初回の相談は<b>0円</b>です<span class="pc">｜Instagramのメッセージで、ひとこと送るだけ</span></div>
+<header class="top"><div class="wrap"><div class="logo"><img src="images/icon.png" alt="">ゆるっとAI時短</div><a class="btn sm" href="https://ig.me/m/aijitann0651" target="_blank" rel="noopener">無料で相談する</a></div></header>
+
+<main>
+<section class="hero"><i class="blob bl1"></i><i class="blob bl2"></i><div class="wrap">
+ <div class="in1">
+  <span class="pill">AI活用の個別相談</span>
+  <h1>AIを、仕事で<br><em>使える</em>状態に。</h1>
+  <p class="lead">お仕事の内容をお聞きして、AIの使い方を一緒に試しながら、自分で使い続けられるところまで伴走します。</p>
+  <div><span class="slash">＼ 初回の相談は無料です ／</span><a class="btn" href="https://ig.me/m/aijitann0651" target="_blank" rel="noopener">無料で相談する（Instagram DM）</a></div>
+ </div>
+ <div class="zero">
+  <div>
+   <small>初回の相談は</small>
+   <div class="big"><b>0</b><span>円</span></div>
+   <p>お仕事のお悩みを、そのまま聞かせてください。</p>
+  </div>
+  <div class="pic"><img class="g" src="images/g_wow.png" alt=""><img class="c2" src="images/c_up.png" alt=""></div>
+ </div>
+ <div class="chips"><span>初回は無料</span><span>仕事に合わせて</span><span>1〜2か月の伴走</span></div>
+</div></section>
+
+<section class="gray"><div class="wrap">
+ <span class="kicker rv">WORRY</span>
+ <h2 class="rv">AIについて、<br>こんなお悩みはありませんか？</h2>
+ <div class="worry">
+  <div class="card rv"><span class="tagp">使ってみた方</span><ul><li>AIを触ってみたものの、仕事では続かなかった</li><li>何をどう頼めばよいのか、分からない</li></ul></div>
+  <div class="card rv"><span class="tagp">仕事で使いたい方</span><ul><li>会社の仕事を、もう少し効率よく進めたい</li><li>自分の仕事のどこにAIが使えるか、知りたい</li></ul></div>
+  <div class="card rv"><span class="tagp">副業をはじめたい方</span><ul><li>副業をはじめるにあたって、AIを活用したい</li><li>ひとりで進めるのが不安</li></ul></div>
+ </div>
+ <span class="arrow rv"></span>
+</div></section>
+
+<section><div class="wrap">
+ <span class="kicker rv">POINT</span>
+ <h2 class="rv">ゆるっとAI時短の<br><em>個別相談</em>、<span class="o">3つ</span>のポイント</h2>
+ <div class="points">
+  <div class="pt rv"><div class="n"><div>POINT<b>01</b></div></div><h3>初回の相談は<br>0円</h3><p>まずは、お仕事のことやお悩みを聞かせてください。AIで何ができそうか、一緒に整理します。</p></div>
+  <div class="pt rv"><div class="n"><div>POINT<b>02</b></div></div><h3>あなたの仕事に<br>合わせて進める</h3><p>一般的な使い方ではなく、あなたの業務で実際に試しながら、使い方を身につけます。</p></div>
+  <div class="pt rv"><div class="n"><div>POINT<b>03</b></div></div><h3>1〜2か月、<br>しっかり伴走</h3><p>終わったあとも、ご自身で使い続けられる状態を目指します。内容と金額は、ご相談のうえ決めます。</p></div>
+ </div>
+</div></section>
+
+<section class="gray" id="works"><div class="wrap">
+ <span class="kicker rv">WORKS</span>
+ <h2 class="rv">実際に作って、<em>試したこと</em></h2>
+ <p class="sub rv">Instagramの動画で公開している、実際の取り組みです。どれも、プログラムは書かずに、AI（クロードコード）に頼んで作っています。</p>
+ <div class="works">
+  <article class="work rv">
+   <div class="vis"><img src="images/assistant.png" alt="自作の音声AIアシスタントの画面（デモ表示）"></div>
+   <div class="body">
+    <div class="no">01</div>
+    <h3>声で話しかけてくる、自作のAIアシスタント</h3>
+    <p>手を2回叩くと起動し、声を文字にして、AIが考え、声で返事をします。専用の画面とスマホ対応も、AIに作ってもらいました。</p>
+    <div class="ask"><i>頼んだこと</i>手を2回叩いたら、声で話しかけてくる、ジャービスみたいなAIアシスタントを作って</div>
+   </div>
+  </article>
+  <article class="work rv">
+   <div class="vis light">
+    <div class="fold">
+     <div class="b"><strong>18</strong>個のファイル</div><div class="ar">→</div><div class="b"><strong>6</strong>フォルダ</div>
+     <div class="chp"><span>写真 4</span><span>スクショ 2</span><span>書類 5</span><span>表 3</span><span>動画・音声 3</span><span>その他 1</span></div>
+    </div>
+   </div>
+   <div class="body">
+    <div class="no">02</div>
+    <h3>散らかったフォルダを、消さずに整理</h3>
+    <p>種類ごとに分けて、前後のファイル数は18個のまま、中身も同じでした。先に分け方を見せてもらう頼み方も試しています。</p>
+    <div class="ask"><i>頼んだこと</i>このフォルダを、種類ごとに分けて</div>
+   </div>
+  </article>
+  <article class="work rv">
+   <div class="vis light"><img src="images/site_menu.png" alt="ひと言で作ったホームページの例" style="height:auto;width:78%;border-radius:8px;box-shadow:0 8px 24px rgba(20,35,90,.18)"></div>
+   <div class="body">
+    <div class="no">03</div>
+    <h3>ひと言で、ホームページを作る</h3>
+    <p>メニュー、営業時間、予約ボタンのあるページが完成しました。店名や値段などの中身は、人が確認する必要があります。</p>
+    <div class="ask"><i>頼んだこと</i>小さなカフェのホームページを作って。メニューと営業時間と予約ボタンもつけて。</div>
+   </div>
+  </article>
+ </div>
+ <p class="note-s rv">※ 02・03は、練習用のダミーのファイル・内容で試した結果です。01の画面は、デモ表示です。</p>
+</div></section>
+
+<section><div class="wrap">
+ <span class="kicker rv">TALK</span>
+ <h2 class="rv">まずは、<em>DMで気軽に</em>どうぞ</h2>
+ <div class="talk">
+  <div class="txt rv">
+   <h3>むずかしい準備は、いりません。<br>お悩みを、ひとことだけ。</h3>
+   <p>「AIを使ってみたけど続かない」「何から始めればいいか分からない」。そんな一言から、お話を聞かせてください。</p>
+   <p style="margin-top:12px;font-weight:700;color:var(--ink)">初回の相談は0円です。</p>
+  </div>
+  <div class="rv">
+   <div class="chat" id="chat">
+    <div class="chat-h"><img src="images/icon.png" alt=""><div><b>ゆるっとAI時短</b><small>Instagram DM</small></div></div>
+    <div class="msg you m1">AIを触ってみたけど、仕事では続かなくて…</div>
+    <div class="dots d1"><i></i><i></i><i></i></div>
+    <div class="msg me m2">どんなお仕事ですか？まずは、いまの仕事の流れを聞かせてください。</div>
+    <div class="dots d2"><i></i><i></i><i></i></div>
+    <div class="msg me m3">一緒に整理して、AIでラクにできるところから試しましょう。</div>
+    <div class="msg me m4">初回は無料です。お気軽にどうぞ。</div>
+   </div>
+   <div class="vcap">相談のやりとりのイメージ</div>
+  </div>
+ </div>
+</div></section>
+
+<section class="gray"><div class="wrap">
+ <span class="kicker rv">SAFE</span>
+ <h2 class="rv">はじめてでも<em>安心</em>して<br>ご相談いただくために</h2>
+ <div class="safe">
+  <div class="card rv"><b>01</b>成果や収入を、保証することはしません。</div>
+  <div class="card rv"><b>02</b>AIの答えは、間違うことがあります。かならず自分の目で確認します。</div>
+  <div class="card rv"><b>03</b>個人情報や、秘密の資料は、無理に出さなくて大丈夫です。</div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <span class="kicker rv">FLOW</span>
+ <h2 class="rv"><span class="o">3つ</span>のステップで、<br>相談スタート</h2>
+ <div class="steps">
+  <div class="step rv"><div class="no">STEP<b>1</b></div><div><h3>DMで、ひとこと送る</h3><p>Instagramのメッセージで、お悩みをひとこと送ってください。</p></div></div>
+  <div class="step rv"><div class="no">STEP<b>2</b></div><div><h3>初回相談（0円）</h3><p>お仕事の内容や、困っていることをお聞きします。AIで何ができそうか、一緒に整理します。</p></div></div>
+  <div class="step rv"><div class="no">STEP<b>3</b></div><div><h3>1〜2か月の伴走</h3><p>あなたの仕事で実際に試しながら、使い方を身につけます。内容と金額は、ご相談のうえ決めます。</p></div></div>
+ </div>
+</div></section>
+
+<section class="gray"><div class="wrap">
+ <span class="kicker rv">FAQ</span>
+ <h2 class="rv">よくあるご質問</h2>
+ <div class="faq">
+  <details class="rv"><summary>AIをほとんど使ったことがなくても大丈夫ですか？</summary><div class="a">はい。基本のところから、あなたの仕事に合わせて、一緒に進めます。</div></details>
+  <details class="rv"><summary>料金はいくらですか？</summary><div class="a">初回の相談は0円です。そのあとの伴走（1〜2か月）は、お話を聞いたうえで、内容に合わせてご相談して決めます。</div></details>
+  <details class="rv"><summary>何を準備すればよいですか？</summary><div class="a">特別な準備は、いりません。困っていることを、ひとことで教えてください。</div></details>
+  <details class="rv"><summary>相談は、どこで、どのように行いますか？</summary><div class="a">まず、Instagramのメッセージ（DM）でご連絡ください。そのあとのやり方は、ご希望を聞いて決めます。</div></details>
+  <details class="rv"><summary>成果は保証してもらえますか？</summary><div class="a">成果や収入の保証は、できません。AIの答えは間違うこともあるため、確認しながら進めます。</div></details>
+ </div>
+</div></section>
+
+<section class="final rv" id="cta"><div class="wrap">
+ <h2>まずは、<span class="o">0円</span>の初回相談から。</h2>
+ <p>お仕事のお悩みを、そのまま聞かせてください。<br>Instagramのメッセージで、ひとこと送るだけです。</p>
+ <a class="btn" href="https://ig.me/m/aijitann0651" target="_blank" rel="noopener">無料で相談する（Instagram DM）</a>
+ <div class="pic"><img class="g" src="images/g_wow.png" alt=""><img class="c2" src="images/c_up.png" alt=""></div>
+</div></section>
+
+<section class="about"><div class="wrap">
+ <span class="kicker rv">ABOUT</span>
+ <h2 class="rv">運営者情報</h2>
+ <dl class="rv">
+  <dt>運営</dt><dd>中山瑠星</dd>
+  <dt>内容</dt><dd>動画編集の仕事をしながら、AIを日々の仕事に取り入れる方法を試して、Instagramで発信しています。</dd>
+  <dt>サービス</dt><dd>AI活用の個別相談（初回0円。その後の伴走は、ご相談のうえ決定）</dd>
+  <dt>連絡先</dt><dd>Instagram <a href="https://www.instagram.com/aijitann0651/" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">@aijitann0651</a> のメッセージ（DM）</dd>
+  <dt>キャラクター</dt><dd>イラストは、AIで作っています。</dd>
+ </dl>
+</div></section>
+</main>
+
+<footer><div class="wrap">© ゆるっとAI時短</div></footer>
+
+<div class="fixed"><a href="https://ig.me/m/aijitann0651" target="_blank" rel="noopener"><span class="z">初回相談<b>0円</b></span><span class="t">無料で相談する ›</span></a></div>
+
+<script>
+(function(){
+ var els=[].slice.call(document.querySelectorAll('.rv'));
+ var chat=document.getElementById('chat');
+ if(location.search.indexOf('static')>-1||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});if(chat)chat.classList.add('play');return}
+ els.forEach(function(e){var sib=[].slice.call(e.parentNode.children).filter(function(x){return x.classList.contains('rv')});e.style.transitionDelay=(sib.indexOf(e)*0.12)+'s'});
+ var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+ els.forEach(function(e){io.observe(e)});
+ if(chat){var io2=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){chat.classList.add('play');io2.disconnect()}})},{threshold:.4});io2.observe(chat)}
+})();
+</script>
+<noscript><style>.rv,.hero .in1>*,.hero .zero,.hero .chips,.msg,.zero .pic img,.final .pic img{opacity:1!important;transform:none!important}</style></noscript>
+</body>
+</html>
