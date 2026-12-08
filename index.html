@@ -38,6 +38,15 @@ header.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);bac
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;letter-spacing:.04em}
 .logo img{width:36px;height:36px;border-radius:50%}
+/* スマホ: 上の名前とボタンは1行のまま、小さくする */
+header.top .logo,header.top .btn{white-space:nowrap}
+header.top .logo img{flex:none}
+header.top .btn{flex:none;margin-left:8px}
+@media(max-width:480px){
+ header.top .logo{font-size:clamp(12px,3.6vw,15px);gap:7px;letter-spacing:0}
+ header.top .logo img{width:32px;height:32px}
+ header.top .btn.sm{font-size:clamp(11px,3vw,13px);padding:8px 12px;letter-spacing:0}
+}
 
 /* ヒーロー */
 .hero{position:relative;padding:62px 0 70px;overflow:hidden;isolation:isolate;text-align:center;
@@ -229,7 +238,7 @@ footer{padding:30px 0 40px;text-align:center;font-size:12.5px;color:var(--sub);b
   <span class="pill">AI活用の個別相談</span>
   <h1>AIを、仕事で<br><em>使える</em>状態に。</h1>
   <p class="lead">お仕事の内容をお聞きして、AIの使い方を一緒に試しながら、自分で使い続けられるところまで伴走します。</p>
-  <div><span class="slash">＼ 初回の相談は無料です ／</span><a class="btn" href="https://ig.me/m/aijitann0651" target="_blank" rel="noopener">無料で相談する（Instagram DM）</a></div>
+  <div><span class="slash">＼ 初回の相談は無料です ／</span><a class="btn" href="https://ig.me/m/aijitann0651" target="_blank" rel="noopener">無料で相談する<span style="display:inline-block">（Instagram DM）</span></a></div>
  </div>
  <div class="zero">
   <div>
@@ -363,7 +372,7 @@ footer{padding:30px 0 40px;text-align:center;font-size:12.5px;color:var(--sub);b
 <section class="final rv" id="cta"><div class="wrap">
  <h2>まずは、<span class="o">0円</span>の初回相談から。</h2>
  <p>お仕事のお悩みを、そのまま聞かせてください。<br>Instagramのメッセージで、ひとこと送るだけです。</p>
- <a class="btn" href="https://ig.me/m/aijitann0651" target="_blank" rel="noopener">無料で相談する（Instagram DM）</a>
+ <a class="btn" href="https://ig.me/m/aijitann0651" target="_blank" rel="noopener">無料で相談する<span style="display:inline-block">（Instagram DM）</span></a>
  <div class="pic"><img class="g" src="images/g_wow.png" alt=""><img class="c2" src="images/c_up.png" alt=""></div>
 </div></section>
 
